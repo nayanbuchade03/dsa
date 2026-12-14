@@ -21,10 +21,12 @@ public class dfs_traversal{
         List<Integer> ans=new ArrayList<>();
 
         // Connected graph, so we can call dfs for any vertex, here we are calling for 0th vertex
+        
         dfsTraversal(adj, visited, ans, 0);
 
 
         // Disconnected graph, so we need to call dfs for all vertices
+
         // for(int i=0;i<adj.size();i++){
         //     if(!visited[i]){
         //         dfsTraversal(adj, visited, ans, i);
