@@ -2,7 +2,7 @@ package graph;
 
 import java.util.*;
 
-public class topological_sort{
+public class topological_sort_dfs{
 
     public static void topoDfs(List<List<Integer>> adj, boolean[] visited, Stack<Integer> st, int u){
         visited[u]=true;
