@@ -2,6 +2,12 @@ package graph;
 
 import java.util.*;
 
+// Here we use normal dfs and bfs to find the number of provinces in a graph. 
+// A province is a group of directly or indirectly connected cities and no other cities 
+// outside of the group. The graph is represented using an adjacency matrix or an adjacency list.
+// We use count variable to count the number of provinces. We can use either dfs or bfs to 
+// traverse the graph and mark the visited nodes.
+
 public class number_of_provinces{
     static int n;
 
